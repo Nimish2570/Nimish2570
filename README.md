@@ -100,7 +100,7 @@ Software Developer | Backend & Full Stack | Java | Python | Microservices
 
 ## Connect With Me
 - 💼 Upwork: https://www.upwork.com/freelancers/~01ba425ce88b59393f
-- 🔗 LinkedIn: <add-your-link>
+- 🔗 LinkedIn: https://www.linkedin.com/in/nimish-chaturvedi-9b27321bb/
 - 📧 Email: Nimish17112002@gmail.com
 
 ---
